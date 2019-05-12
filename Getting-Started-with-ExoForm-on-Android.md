@@ -1,7 +1,7 @@
 ### Preface
 The contents of this blog post are referring to ExoForm version 1.1.0. That is, the dependency in your build.gradle file will look like this:
 implementation 'com.github.pandeykamlendra42:ExoForm:v1.1.0'
-For reference, the code for this version is available here: ExoForm 1.1.0 
+
 
 
 ### Introduction
@@ -10,8 +10,8 @@ For those of you who've never heard of ExoForm, you've stumbled across a golden 
 
 ### Core Widgets vs ExoForm
 In essence, ExoForm is just plain-old better than core widget pattern. 
-Very easy to play with nested subforms
-Multiple form layout designs & all major fields availability
-Auto-Suggest feature for text fields
-Developer free to choose own Media Picker for input type File element
-Very easy to use & fully customizable
+* Very easy to play with nested subforms
+* Multiple form layout designs & all major fields availability
+* Auto-Suggest feature for text fields
+* Developer free to choose own Media Picker for input type File element
+* Very easy to use & fully customizable
